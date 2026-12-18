@@ -42,5 +42,10 @@ for c in chunks:
         problems.append(f"order: {c['id']} comes after {prev[1]}")
     last[c["law"]] = (key, c["id"])
 
+# 4) no gap in the article numbers of a law (a missing article, e.g. 55 was missing once)
+for law in {c["law"] for c in chunks}:
+    nums = {article_key(c["article"])[0] for c in chunks if c["law"] == law and article_key(c["article"])}
+    problems += [f"gap: {law} has no article {n}" for n in range(1, max(nums) + 1) if n not in nums]
+
 print(len(chunks), "chunks checked")
 print("\n".join(problems) if problems else "no problems found")

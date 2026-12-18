@@ -93,3 +93,20 @@ Rules for the fields:
 
 **After any chunk change.** Delete the cached embeddings in `demo/data/index/` (except `.gitkeep`). The cache name depends only on the embedder, so old embeddings would otherwise be reused. Then re-run the retrieval notebooks.
 
+
+## Update 2: section titles on every article, article 55, repealed flag
+
+**What was wrong.**
+- A section title (باب / فصل / title line) was only added to the first article under it. Only 35 of 188 chunks had one, so for example `law25_1920_a010` ("الفرقة بالعيب طلاق بائن") had no context.
+- Article 55 of law 1/2000 was missing from the source text (the PDF jumps from 54 to 56).
+- The word "دستورية" (end of `law25_1929_a018bis3`) was moved to the start of `law25_1929_a019` as if it were a title.
+- Repealed articles ("ألغيت ...") were retrieved like normal articles.
+
+**What changed.**
+- `chunking/chunk_articles.py`: `update_section()` keeps the current باب / فصل / title and every article gets it. New field `section` (text of the path, levels joined with " > "), and `text` now starts with the whole path. `heading` is unchanged. `NOT_HEADINGS` has one more line. New field `repealed` (true when the body starts with "ألغيت").
+- `chunking/personal_status_laws_compilation.txt`: added article 55 (copied from `raw/secondary/personal_status_laws_compilation_2003.doc`, two obvious typos fixed: "فرار" -> "قرار", "ألاف" -> "آلاف"). Check it against the official gazette.
+- `data/chunks.json` regenerated: 189 chunks (new id `law1_2000_a055`). 99 chunk texts changed because of the section path. Ids of the other 188 chunks are unchanged, so `test_set.json` still works.
+- `demo/registry.py`: `build()` drops chunks with `repealed: true` before indexing. They stay in `chunks.json` (4 chunks: `law25_1920_a003`, `a007`, `a012`, `law25_1929_a018bis3`). No test question uses them.
+- `data/check_chunks.py`: new check, no gap in the article numbers of a law.
+
+**After this change.** Re-run the retrieval notebooks. `demo/blocks/dense.py` re-encodes by itself when the chunk text changes, but deleting the files in `demo/data/index/` is still safe.

@@ -9,6 +9,7 @@ from blocks.rerankers import Reranker
 
 
 def build(cfg: dict, chunks: list[dict]):
+    chunks = [c for c in chunks if not c.get("repealed")]     # repealed articles stay in chunks.json but are not retrieved
     embedder = Embedder(cfg["embedder"])
     dense = DenseRetriever(chunks, embedder)
 
