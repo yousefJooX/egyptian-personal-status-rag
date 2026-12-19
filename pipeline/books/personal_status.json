@@ -1,0 +1,118 @@
+{
+ "_comment": "Config for one book. chunk.py has no book-specific text; everything here is data.",
+ "source": "chunking/personal_status_laws_compilation.txt",
+ "out": "data/chunks.json",
+ "page_marker": "^=== صفحة (\\d+) ===$",
+ "article_regex": "^مادة\\s+(\\d+)\\s*(.*)$",
+ "article_label": "مادة",
+ "id_digits": 3,
+ "bis_word": "مكرر",
+ "ordinal_suffix": {
+  "ثانيا": "2",
+  "ثالثا": "3"
+ },
+ "laws": [
+  {
+   "pages": [
+    2,
+    5
+   ],
+   "id": "law25_1920",
+   "name": "القانون 25 لسنة 1920"
+  },
+  {
+   "pages": [
+    6,
+    15
+   ],
+   "id": "law25_1929",
+   "name": "القانون 25 لسنة 1929"
+  },
+  {
+   "pages": [
+    19,
+    44
+   ],
+   "id": "law1_2000",
+   "name": "القانون 1 لسنة 2000"
+  },
+  {
+   "pages": [
+    45,
+    45
+   ],
+   "id": "decree1086_2000",
+   "name": "قرار وزير العدل 1086 لسنة 2000"
+  },
+  {
+   "pages": [
+    46,
+    47
+   ],
+   "id": "decree1087_2000",
+   "name": "قرار وزير العدل 1087 لسنة 2000"
+  },
+  {
+   "pages": [
+    48,
+    51
+   ],
+   "id": "decree1088_2000",
+   "name": "قرار وزير العدل 1088 لسنة 2000"
+  },
+  {
+   "pages": [
+    52,
+    55
+   ],
+   "id": "decree1089_2000",
+   "name": "قرار وزير العدل 1089 لسنة 2000"
+  },
+  {
+   "pages": [
+    56,
+    58
+   ],
+   "id": "decree1090_2000",
+   "name": "قرار وزير العدل 1090 لسنة 2000"
+  },
+  {
+   "pages": [
+    61,
+    65
+   ],
+   "id": "law10_2004",
+   "name": "القانون 10 لسنة 2004 (محاكم الأسرة)"
+  }
+ ],
+ "new_law_prefixes": [
+  "القانون رقم",
+  "قرار وزير العدل رقم"
+ ],
+ "section_levels": {
+  "top": [
+   "الباب",
+   "القسم"
+  ],
+  "mid": [
+   "الفصل"
+  ],
+  "sub": [
+   "أولا",
+   "ثانيا",
+   "ثالثا"
+  ]
+ },
+ "heading_max_words": 8,
+ "heading_bad_endings": [
+  ".",
+  ":",
+  "،"
+ ],
+ "not_headings": [
+  "إحدى الحدائق العامة",
+  "دستورية",
+  "عدم صلاحيته لأداء العمل من الإحصائيين الاجتماعيين"
+ ],
+ "repealed_word": "ألغيت"
+}
