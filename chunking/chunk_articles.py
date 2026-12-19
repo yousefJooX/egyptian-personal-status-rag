@@ -45,18 +45,44 @@ def article_suffix(num, extra):
     return s
 
 
+# Lines that look like titles to is_heading() but are really the last line of the previous
+# article (found by review: they were being moved to the start of the next article).
+NOT_HEADINGS = {
+    "إحدى الحدائق العامة",                                    # decree1087_2000, end of article 4
+    "عدم صلاحيته لأداء العمل من الإحصائيين الاجتماعيين",       # decree1089_2000, end of article 3
+    "دستورية",                                                # law25_1929, end of article 18 مكرر ثالثا ("... 5 لسنة 8 ق. دستورية")
+}
+
+
 def is_heading(line):
     """Short line that is not a sentence -> probably a title."""
     return (0 < len(line.split()) <= 8
+            and line not in NOT_HEADINGS
             and not line.endswith((".", ":", "،"))   
             and not re.search(r"\d", line)          
             and not line.startswith("ألغيت"))        
+
+
+def update_section(path, titles):
+    """path = [الباب/القسم, الفصل, other title]. Update it with the title lines found before an article.
+    A line that starts a باب/قسم/فصل opens that level; the title lines after it join that level."""
+    lvl = None
+    for t in titles:
+        if t.startswith(("الباب", "القسم")):
+            path[:], lvl = [t, "", ""], 0
+        elif t.startswith("الفصل"):
+            path[1:], lvl = [t, ""], 1
+        elif lvl is None or t.startswith(("أولا", "ثانيا", "ثالثا")):
+            path[2], lvl = t, 2
+        else:
+            path[lvl] += " " + t
 
 
 def build_chunks(src=SRC):
     chunks = []    # finished articles
     cur = None     # the article we're filling right now
     page = 0       # current PDF page
+    section, section_law = ["", "", ""], None   # titles that apply to the article we're filling
 
     for raw in open(src, encoding="utf-8"):
         line = raw.strip()
@@ -79,6 +105,9 @@ def build_chunks(src=SRC):
                 while len(cur["lines"]) > 1 and is_heading(cur["lines"][-1]):
                     heading.insert(0, cur["lines"].pop())
                 chunks.append(cur)
+            if law_id != section_law:                       # new law -> forget the old titles
+                section, section_law = ["", "", ""], law_id
+            update_section(section, heading)
             num, extra = m.group(1), m.group(2).strip()
             label = (num + " " + re.sub(r"\(.*?\)", "", extra)).strip()   # "76 مكرر", drop "(مضافة)"
             suffix = article_suffix(num, extra)                               # "a076bis"
@@ -86,7 +115,8 @@ def build_chunks(src=SRC):
                    "law": law_id, "law_name": law_name,
                    "article": suffix[1:].lstrip("0"),                         # "76bis"
                    "label": label,
-                   "heading": " | ".join(heading), "page": page, "lines": []}
+                   "heading": " | ".join(heading), "section": [x for x in section if x],
+                   "page": page, "lines": []}
             continue
 
         # (C) a normal line -> add it to the current article
@@ -109,10 +139,12 @@ def finalize(chunks):
     out = []
     for c in chunks:
         body = "\n".join(c["lines"])
-        title = c["heading"].replace(" | ", "\n")
+        title = "\n".join(c["section"])            # every article keeps its باب/فصل/title, not only the first one
         text = (title + "\n" if title else "") + f"مادة {c['label']}\n" + body
         out.append({"id": c["id"], "text": text, "law": c["law"], "article": c["article"],
                     "page": c["page"], "law_name": c["law_name"], "heading": c["heading"],
+                    "section": " > ".join(c["section"]),
+                    "repealed": body.lstrip().startswith("ألغيت"),     # "ألغيت بالقانون ..." -> not in force
                     "n_words": len(body.split())})
     return out
 

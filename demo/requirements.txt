@@ -3,3 +3,7 @@ FlagEmbedding
 faiss-cpu
 sentence-transformers
 numpy
+rank-bm25
+transformers
+accelerate
+bitsandbytes

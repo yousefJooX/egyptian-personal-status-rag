@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
-results/*
-!results/.gitkeep
+.vscode/
+results/kaggle/*
 data/index/*
 !data/index/.gitkeep
+evaluation_results/*
