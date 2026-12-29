@@ -1,5 +1,7 @@
 # Task 8 retrieval lab
 
+**[تشغيل الداشبورد للفريق · Windows / Linux / macOS](START_HERE.md)** · [Dataset review and version history](../dataset_quality/README.md)
+
 Compare five BM25 indexing strategies on the same 160 questions. See [measured results](BASELINE.md). This branch revises wording and labels in the extension only. Re-run every system against this revision. Never compare scores from different input digests as evidence for a better splitter.
 
 ## Run from the repository root

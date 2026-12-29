@@ -87,7 +87,9 @@ for box, label, value in zip(
     ],
 ):
     box.metric(label, value)
-a, e, c, g = st.tabs(["Compare", "Inspect evidence", "Challenge set", "Model answers"])
+a, e, c, g, quality = st.tabs(
+    ["Compare", "Inspect evidence", "Challenge set", "Model answers", "Dataset review"]
+)
 with a:
     st.subheader("Which method retrieves all required articles?")
     st.bar_chart(
@@ -221,4 +223,68 @@ with g:
         st.dataframe(pd.DataFrame(results))
     st.caption(
         "A correct citation ID does not establish factual support. Check claims manually against the actual retrieved text."
+    )
+
+with quality:
+    from demo.dataset_quality.validate_quality import validate
+
+    version, metadata, spans, review = validate()
+    st.subheader(f"Dataset v{version['current']} · independent review")
+    st.caption(
+        "All 160 questions, independent of the comparison filters. Edit review_status.csv in Git to record decisions."
+    )
+    log = {r["qid"]: r for r in review}
+    labels = {m["qid"]: m for m in metadata}
+    evidence = {s["qid"]: s for s in spans}
+    st.write(dict(Counter(r["status"] for r in review)))
+    group = st.selectbox(
+        "Review queue", ["Long evidence", "Extension", "Refusals", "All records"]
+    )
+    pool = [
+        x
+        for x in qs
+        if {
+            "Long evidence": x["qid"] in evidence,
+            "Extension": int(x["qid"][2:]) > 100,
+            "Refusals": not x["answerable"],
+            "All records": True,
+        }[group]
+    ]
+    item = st.selectbox("Review ID", [x["qid"] for x in pool])
+    selected = next(x for x in pool if x["qid"] == item)
+    label = labels[item]
+    st.caption(
+        " · ".join(
+            [
+                log[item]["status"],
+                label["topic"],
+                label["language_style"],
+                label["reasoning_type"],
+                label["difficulty"],
+            ]
+        )
+    )
+    st.subheader(selected["question"])
+    st.info(selected["reference_answer"])
+    if item in evidence:
+        span = evidence[item]
+        if span["ocr_check"]:
+            st.warning(
+                "Check OCR against the source scan before approving this answer."
+            )
+        st.caption(
+            f"Verbatim evidence · {span['chunk_id']} · [{span['start']}, {span['end']})"
+        )
+        st.write(span["text"])
+    if not selected["answerable"]:
+        st.caption(
+            "Check the entire corpus for a supported answer before accepting a refusal."
+        )
+    for source in selected["gold_chunks"]:
+        with st.expander(source):
+            st.write(by[source]["text"])
+    st.download_button(
+        "Download review CSV",
+        (b.HERE.parent / "dataset_quality/review_status.csv").read_bytes(),
+        "review_status.csv",
     )
