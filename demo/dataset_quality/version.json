@@ -1,0 +1,36 @@
+{
+  "current": "1.2",
+  "eligible": 185,
+  "corpus_sha256": "9642c12a4b917b2e9dd77283e9fb467f6c254a302b51b7a20f4ae5ea1c7887eb",
+  "metadata_sha256": "65edc421b9d9d649be68e2b2cafe804f4210abdee754445029c92c96bf88f97a",
+  "evidence_sha256": "a0f641e42f3bbf5aee3a8cd643f5a5ea58d08544ba18373ac32f77bd6735e50d",
+  "history": [
+    {
+      "version": "1.0",
+      "commit": "d73721f6a75d1363fbcc39634c8f78f24035f961",
+      "snapshot_date": "2026-12-19",
+      "questions": 100,
+      "answerable": 90,
+      "covered": 69,
+      "sha256": "397420c90d2bf7e25ab351158ce4b6bc592b514f30ac2d7bc6e00d3add7dead3"
+    },
+    {
+      "version": "1.1",
+      "commit": "d2ec4a688f4426b5bd33425e107eaaf43f60705e",
+      "snapshot_date": "2026-12-29",
+      "questions": 160,
+      "answerable": 145,
+      "covered": 126,
+      "sha256": "659ae0e315beffbb94010cf4fd375dbcaeeb9050e08207aba5961d17438b7666"
+    },
+    {
+      "version": "1.2",
+      "commit": "7e79933cab06842dffd77af7c4ef884d8f13cdc6",
+      "snapshot_date": "2026-12-29",
+      "questions": 160,
+      "answerable": 145,
+      "covered": 126,
+      "sha256": "821bf902eec6017a4b94b6fcdf13c574abe6b03e80ab027198c88f74d4b41d65"
+    }
+  ]
+}

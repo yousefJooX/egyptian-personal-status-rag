@@ -1,0 +1,2247 @@
+[
+  {
+    "qid": "q_001",
+    "topic": "maintenance_enforcement",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a076bis",
+        "law": "law1_2000",
+        "article": "76bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_002",
+    "topic": "representation",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a003",
+        "law": "law1_2000",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_003",
+    "topic": "divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a005",
+        "law": "law25_1929",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_004",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "decree1087_2000_a004",
+        "law": "decree1087_2000",
+        "article": "4"
+      },
+      {
+        "chunk_id": "decree1087_2000_a005",
+        "law": "decree1087_2000",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_005",
+    "topic": "family_jurisdiction",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a012",
+        "law": "law10_2004",
+        "article": "12"
+      }
+    ]
+  },
+  {
+    "qid": "q_006",
+    "topic": "cooking",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_007",
+    "topic": "sports",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_008",
+    "topic": "taxation",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_009",
+    "topic": "litigation_capacity",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a002",
+        "law": "law1_2000",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_010",
+    "topic": "settlement",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a006",
+        "law": "law10_2004",
+        "article": "6"
+      },
+      {
+        "chunk_id": "law10_2004_a008",
+        "law": "law10_2004",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_011",
+    "topic": "procedural_time",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a001",
+        "law": "law1_2000",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_012",
+    "topic": "khula",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a020",
+        "law": "law1_2000",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_013",
+    "topic": "maintenance_enforcement",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a065",
+        "law": "law1_2000",
+        "article": "65"
+      }
+    ]
+  },
+  {
+    "qid": "q_014",
+    "topic": "divorce_notice",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a005bis",
+        "law": "law25_1929",
+        "article": "5bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_015",
+    "topic": "child_enforcement",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "decree1087_2000_a002",
+        "law": "decree1087_2000",
+        "article": "2"
+      },
+      {
+        "chunk_id": "decree1087_2000_a003",
+        "law": "decree1087_2000",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_016",
+    "topic": "absence_divorce",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a012",
+        "law": "law25_1929",
+        "article": "12"
+      }
+    ]
+  },
+  {
+    "qid": "q_017",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_018",
+    "topic": "court_fees",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a003",
+        "law": "law1_2000",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_019",
+    "topic": "settlement",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a008",
+        "law": "law10_2004",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_020",
+    "topic": "reconciliation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a018",
+        "law": "law1_2000",
+        "article": "18"
+      }
+    ]
+  },
+  {
+    "qid": "q_021",
+    "topic": "family_courts",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a010",
+        "law": "law10_2004",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_022",
+    "topic": "family_courts",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a002",
+        "law": "law10_2004",
+        "article": "2"
+      },
+      {
+        "chunk_id": "law10_2004_a011",
+        "law": "law10_2004",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_023",
+    "topic": "inheritance",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a024",
+        "law": "law1_2000",
+        "article": "24"
+      }
+    ]
+  },
+  {
+    "qid": "q_024",
+    "topic": "maintenance_priority",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a077",
+        "law": "law1_2000",
+        "article": "77"
+      }
+    ]
+  },
+  {
+    "qid": "q_025",
+    "topic": "defect_divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a009",
+        "law": "law25_1920",
+        "article": "9"
+      },
+      {
+        "chunk_id": "law25_1920_a010",
+        "law": "law25_1920",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_026",
+    "topic": "hearings",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a005",
+        "law": "law1_2000",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_027",
+    "topic": "social_report",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a004",
+        "law": "law1_2000",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_028",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a019",
+        "law": "decree1088_2000",
+        "article": "19"
+      }
+    ]
+  },
+  {
+    "qid": "q_029",
+    "topic": "shopping",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_030",
+    "topic": "banking",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_031",
+    "topic": "geography",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_032",
+    "topic": "criminal_law",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_033",
+    "topic": "taxation",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_034",
+    "topic": "traffic_liability",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_035",
+    "topic": "sports",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_036",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a001",
+        "law": "law25_1920",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_037",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a001",
+        "law": "law25_1920",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_038",
+    "topic": "spousal_support",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a001",
+        "law": "law25_1920",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_039",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a001",
+        "law": "law25_1920",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_040",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a001",
+        "law": "law25_1920",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_041",
+    "topic": "nonpayment",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a004",
+        "law": "law25_1920",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_042",
+    "topic": "nonpayment",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a004",
+        "law": "law25_1920",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_043",
+    "topic": "nonpayment",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a005",
+        "law": "law25_1920",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_044",
+    "topic": "nonpayment",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a005",
+        "law": "law25_1920",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_045",
+    "topic": "nonpayment",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a006",
+        "law": "law25_1920",
+        "article": "6"
+      }
+    ]
+  },
+  {
+    "qid": "q_046",
+    "topic": "divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a001",
+        "law": "law25_1929",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_047",
+    "topic": "divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a002",
+        "law": "law25_1929",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_048",
+    "topic": "divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a003",
+        "law": "law25_1929",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_049",
+    "topic": "divorce",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a004",
+        "law": "law25_1929",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_050",
+    "topic": "harm_divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a006",
+        "law": "law25_1929",
+        "article": "6"
+      }
+    ]
+  },
+  {
+    "qid": "q_051",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a007",
+        "law": "law25_1929",
+        "article": "7"
+      }
+    ]
+  },
+  {
+    "qid": "q_052",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a008",
+        "law": "law25_1929",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_053",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a009",
+        "law": "law25_1929",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_054",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a010",
+        "law": "law25_1929",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_055",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a010",
+        "law": "law25_1929",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_056",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011",
+        "law": "law25_1929",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_057",
+    "topic": "remarriage",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis",
+        "law": "law25_1929",
+        "article": "11bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_058",
+    "topic": "remarriage",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis",
+        "law": "law25_1929",
+        "article": "11bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_059",
+    "topic": "remarriage",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis",
+        "law": "law25_1929",
+        "article": "11bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_060",
+    "topic": "obedience_notice",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis2",
+        "law": "law25_1929",
+        "article": "11bis2"
+      }
+    ]
+  },
+  {
+    "qid": "q_061",
+    "topic": "obedience_notice",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis2",
+        "law": "law25_1929",
+        "article": "11bis2"
+      }
+    ]
+  },
+  {
+    "qid": "q_062",
+    "topic": "obedience_notice",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a011bis2",
+        "law": "law25_1929",
+        "article": "11bis2"
+      }
+    ]
+  },
+  {
+    "qid": "q_063",
+    "topic": "parentage",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a015",
+        "law": "law25_1929",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_064",
+    "topic": "parentage",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a015",
+        "law": "law25_1929",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_065",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a016",
+        "law": "law25_1929",
+        "article": "16"
+      }
+    ]
+  },
+  {
+    "qid": "q_066",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a016",
+        "law": "law25_1929",
+        "article": "16"
+      }
+    ]
+  },
+  {
+    "qid": "q_067",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a016",
+        "law": "law25_1929",
+        "article": "16"
+      }
+    ]
+  },
+  {
+    "qid": "q_068",
+    "topic": "custody",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_069",
+    "topic": "custody",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_070",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_071",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_072",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_073",
+    "topic": "custody",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_074",
+    "topic": "custody",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a020",
+        "law": "law25_1929",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_075",
+    "topic": "missing_person",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a021",
+        "law": "law25_1929",
+        "article": "21"
+      }
+    ]
+  },
+  {
+    "qid": "q_076",
+    "topic": "missing_person",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a021",
+        "law": "law25_1929",
+        "article": "21"
+      }
+    ]
+  },
+  {
+    "qid": "q_077",
+    "topic": "missing_person",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a021",
+        "law": "law25_1929",
+        "article": "21"
+      }
+    ]
+  },
+  {
+    "qid": "q_078",
+    "topic": "asset_protection",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a033",
+        "law": "law1_2000",
+        "article": "33"
+      }
+    ]
+  },
+  {
+    "qid": "q_079",
+    "topic": "asset_protection",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a034",
+        "law": "law1_2000",
+        "article": "34"
+      }
+    ]
+  },
+  {
+    "qid": "q_080",
+    "topic": "asset_protection",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a033",
+        "law": "law1_2000",
+        "article": "33"
+      },
+      {
+        "chunk_id": "law1_2000_a034",
+        "law": "law1_2000",
+        "article": "34"
+      },
+      {
+        "chunk_id": "law1_2000_a035",
+        "law": "law1_2000",
+        "article": "35"
+      }
+    ]
+  },
+  {
+    "qid": "q_081",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a036",
+        "law": "law1_2000",
+        "article": "36"
+      }
+    ]
+  },
+  {
+    "qid": "q_082",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a037",
+        "law": "law1_2000",
+        "article": "37"
+      }
+    ]
+  },
+  {
+    "qid": "q_083",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a038",
+        "law": "law1_2000",
+        "article": "38"
+      }
+    ]
+  },
+  {
+    "qid": "q_084",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a039",
+        "law": "law1_2000",
+        "article": "39"
+      }
+    ]
+  },
+  {
+    "qid": "q_085",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a040",
+        "law": "law1_2000",
+        "article": "40"
+      }
+    ]
+  },
+  {
+    "qid": "q_086",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a041",
+        "law": "law1_2000",
+        "article": "41"
+      }
+    ]
+  },
+  {
+    "qid": "q_087",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a041",
+        "law": "law1_2000",
+        "article": "41"
+      },
+      {
+        "chunk_id": "law1_2000_a042",
+        "law": "law1_2000",
+        "article": "42"
+      }
+    ]
+  },
+  {
+    "qid": "q_088",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a043",
+        "law": "law1_2000",
+        "article": "43"
+      }
+    ]
+  },
+  {
+    "qid": "q_089",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a043",
+        "law": "law1_2000",
+        "article": "43"
+      },
+      {
+        "chunk_id": "law1_2000_a044",
+        "law": "law1_2000",
+        "article": "44"
+      }
+    ]
+  },
+  {
+    "qid": "q_090",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a046",
+        "law": "law1_2000",
+        "article": "46"
+      }
+    ]
+  },
+  {
+    "qid": "q_091",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a046",
+        "law": "law1_2000",
+        "article": "46"
+      }
+    ]
+  },
+  {
+    "qid": "q_092",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a047",
+        "law": "law1_2000",
+        "article": "47"
+      }
+    ]
+  },
+  {
+    "qid": "q_093",
+    "topic": "incapacity",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a048",
+        "law": "law1_2000",
+        "article": "48"
+      }
+    ]
+  },
+  {
+    "qid": "q_094",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a049",
+        "law": "law1_2000",
+        "article": "49"
+      }
+    ]
+  },
+  {
+    "qid": "q_095",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a056",
+        "law": "law1_2000",
+        "article": "56"
+      }
+    ]
+  },
+  {
+    "qid": "q_096",
+    "topic": "estate_liquidation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a045",
+        "law": "law1_2000",
+        "article": "45"
+      }
+    ]
+  },
+  {
+    "qid": "q_097",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a050",
+        "law": "law1_2000",
+        "article": "50"
+      }
+    ]
+  },
+  {
+    "qid": "q_098",
+    "topic": "court_fees",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a051",
+        "law": "law1_2000",
+        "article": "51"
+      }
+    ]
+  },
+  {
+    "qid": "q_099",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a053",
+        "law": "law1_2000",
+        "article": "53"
+      }
+    ]
+  },
+  {
+    "qid": "q_100",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a054",
+        "law": "law1_2000",
+        "article": "54"
+      }
+    ]
+  },
+  {
+    "qid": "q_101",
+    "topic": "legal_representation",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a009",
+        "law": "law1_2000",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_102",
+    "topic": "estate_liquidation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a009",
+        "law": "law1_2000",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_103",
+    "topic": "territorial_jurisdiction",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a015",
+        "law": "law1_2000",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_104",
+    "topic": "guardianship",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a015",
+        "law": "law1_2000",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_105",
+    "topic": "social_report",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a009",
+        "law": "decree1089_2000",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_106",
+    "topic": "social_report",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a009",
+        "law": "decree1089_2000",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_107",
+    "topic": "estate_liquidation",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1090_2000_a002",
+        "law": "decree1090_2000",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_108",
+    "topic": "registry",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1090_2000_a002",
+        "law": "decree1090_2000",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_109",
+    "topic": "defect_divorce",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a011",
+        "law": "law25_1920",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_110",
+    "topic": "visitation",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1087_2000_a006",
+        "law": "decree1087_2000",
+        "article": "6"
+      }
+    ]
+  },
+  {
+    "qid": "q_111",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a010",
+        "law": "decree1088_2000",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_112",
+    "topic": "judicial_police",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1086_2000_a001",
+        "law": "decree1086_2000",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_113",
+    "topic": "guardianship",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a002",
+        "law": "decree1088_2000",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_114",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a003",
+        "law": "decree1088_2000",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_115",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a004",
+        "law": "decree1088_2000",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_116",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a006",
+        "law": "decree1088_2000",
+        "article": "6"
+      }
+    ]
+  },
+  {
+    "qid": "q_117",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a008",
+        "law": "decree1088_2000",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_118",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a011",
+        "law": "decree1088_2000",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_119",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a013",
+        "law": "decree1088_2000",
+        "article": "13"
+      }
+    ]
+  },
+  {
+    "qid": "q_120",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a014",
+        "law": "decree1088_2000",
+        "article": "14"
+      }
+    ]
+  },
+  {
+    "qid": "q_121",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a015",
+        "law": "decree1088_2000",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_122",
+    "topic": "asset_inventory",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a020",
+        "law": "decree1088_2000",
+        "article": "20"
+      }
+    ]
+  },
+  {
+    "qid": "q_123",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a021",
+        "law": "decree1088_2000",
+        "article": "21"
+      }
+    ]
+  },
+  {
+    "qid": "q_124",
+    "topic": "social_office",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a001",
+        "law": "decree1089_2000",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_125",
+    "topic": "social_office",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a003",
+        "law": "decree1089_2000",
+        "article": "3"
+      }
+    ]
+  },
+  {
+    "qid": "q_126",
+    "topic": "social_office",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a005",
+        "law": "decree1089_2000",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_127",
+    "topic": "social_report",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a007",
+        "law": "decree1089_2000",
+        "article": "7"
+      }
+    ]
+  },
+  {
+    "qid": "q_128",
+    "topic": "social_report",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a008",
+        "law": "decree1089_2000",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_129",
+    "topic": "social_report",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a010",
+        "law": "decree1089_2000",
+        "article": "10"
+      }
+    ]
+  },
+  {
+    "qid": "q_130",
+    "topic": "social_office",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a011",
+        "law": "decree1089_2000",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_131",
+    "topic": "registry",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "decree1090_2000_a001",
+        "law": "decree1090_2000",
+        "article": "1"
+      }
+    ]
+  },
+  {
+    "qid": "q_132",
+    "topic": "spousal_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law25_1920_a002",
+        "law": "law25_1920",
+        "article": "2"
+      }
+    ]
+  },
+  {
+    "qid": "q_133",
+    "topic": "absence_divorce",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a013",
+        "law": "law25_1929",
+        "article": "13"
+      }
+    ]
+  },
+  {
+    "qid": "q_134",
+    "topic": "imprisonment_divorce",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a014",
+        "law": "law25_1929",
+        "article": "14"
+      }
+    ]
+  },
+  {
+    "qid": "q_135",
+    "topic": "divorce_compensation",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a018bis",
+        "law": "law25_1929",
+        "article": "18bis"
+      }
+    ]
+  },
+  {
+    "qid": "q_136",
+    "topic": "child_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a018bis2",
+        "law": "law25_1929",
+        "article": "18bis2"
+      }
+    ]
+  },
+  {
+    "qid": "q_137",
+    "topic": "dowry",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a019",
+        "law": "law25_1929",
+        "article": "19"
+      }
+    ]
+  },
+  {
+    "qid": "q_138",
+    "topic": "missing_person",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a022",
+        "law": "law25_1929",
+        "article": "22"
+      }
+    ]
+  },
+  {
+    "qid": "q_139",
+    "topic": "parentage",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a007",
+        "law": "law1_2000",
+        "article": "7"
+      }
+    ]
+  },
+  {
+    "qid": "q_140",
+    "topic": "arbitration",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a019",
+        "law": "law1_2000",
+        "article": "19"
+      }
+    ]
+  },
+  {
+    "qid": "q_141",
+    "topic": "income_inquiry",
+    "language_style": "formal_ar",
+    "difficulty": "easy",
+    "reasoning_type": "lookup",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a023",
+        "law": "law1_2000",
+        "article": "23"
+      }
+    ]
+  },
+  {
+    "qid": "q_142",
+    "topic": "asset_protection",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a031",
+        "law": "law1_2000",
+        "article": "31"
+      }
+    ]
+  },
+  {
+    "qid": "q_143",
+    "topic": "custody",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a070",
+        "law": "law1_2000",
+        "article": "70"
+      }
+    ]
+  },
+  {
+    "qid": "q_144",
+    "topic": "family_courts",
+    "language_style": "egyptian_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a004",
+        "law": "law10_2004",
+        "article": "4"
+      }
+    ]
+  },
+  {
+    "qid": "q_145",
+    "topic": "appeals",
+    "language_style": "formal_ar",
+    "difficulty": "medium",
+    "reasoning_type": "conditional",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a014",
+        "law": "law10_2004",
+        "article": "14"
+      }
+    ]
+  },
+  {
+    "qid": "q_146",
+    "topic": "waiting_period_support",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law25_1929_a017",
+        "law": "law25_1929",
+        "article": "17"
+      },
+      {
+        "chunk_id": "law25_1929_a023",
+        "law": "law25_1929",
+        "article": "23"
+      }
+    ]
+  },
+  {
+    "qid": "q_147",
+    "topic": "incapacity",
+    "language_style": "formal_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a028",
+        "law": "law1_2000",
+        "article": "28"
+      },
+      {
+        "chunk_id": "law1_2000_a030",
+        "law": "law1_2000",
+        "article": "30"
+      }
+    ]
+  },
+  {
+    "qid": "q_148",
+    "topic": "child_enforcement",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a066",
+        "law": "law1_2000",
+        "article": "66"
+      },
+      {
+        "chunk_id": "law1_2000_a068",
+        "law": "law1_2000",
+        "article": "68"
+      }
+    ]
+  },
+  {
+    "qid": "q_149",
+    "topic": "visitation",
+    "language_style": "formal_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a067",
+        "law": "law1_2000",
+        "article": "67"
+      },
+      {
+        "chunk_id": "decree1087_2000_a008",
+        "law": "decree1087_2000",
+        "article": "8"
+      }
+    ]
+  },
+  {
+    "qid": "q_150",
+    "topic": "family_insurance",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law1_2000_a071",
+        "law": "law1_2000",
+        "article": "71"
+      },
+      {
+        "chunk_id": "law1_2000_a075",
+        "law": "law1_2000",
+        "article": "75"
+      }
+    ]
+  },
+  {
+    "qid": "q_151",
+    "topic": "asset_inventory",
+    "language_style": "formal_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "decree1088_2000_a003",
+        "law": "decree1088_2000",
+        "article": "3"
+      },
+      {
+        "chunk_id": "decree1088_2000_a005",
+        "law": "decree1088_2000",
+        "article": "5"
+      }
+    ]
+  },
+  {
+    "qid": "q_152",
+    "topic": "social_office",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "decree1089_2000_a001",
+        "law": "decree1089_2000",
+        "article": "1"
+      },
+      {
+        "chunk_id": "decree1089_2000_a011",
+        "law": "decree1089_2000",
+        "article": "11"
+      }
+    ]
+  },
+  {
+    "qid": "q_153",
+    "topic": "family_courts",
+    "language_style": "formal_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a001",
+        "law": "law10_2004",
+        "article": "1"
+      },
+      {
+        "chunk_id": "law10_2004_a015",
+        "law": "law10_2004",
+        "article": "15"
+      }
+    ]
+  },
+  {
+    "qid": "q_154",
+    "topic": "settlement",
+    "language_style": "egyptian_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a005",
+        "law": "law10_2004",
+        "article": "5"
+      },
+      {
+        "chunk_id": "law10_2004_a007",
+        "law": "law10_2004",
+        "article": "7"
+      }
+    ]
+  },
+  {
+    "qid": "q_155",
+    "topic": "settlement",
+    "language_style": "formal_ar",
+    "difficulty": "hard",
+    "reasoning_type": "multi_evidence",
+    "sources": [
+      {
+        "chunk_id": "law10_2004_a007",
+        "law": "law10_2004",
+        "article": "7"
+      },
+      {
+        "chunk_id": "law10_2004_a009",
+        "law": "law10_2004",
+        "article": "9"
+      }
+    ]
+  },
+  {
+    "qid": "q_156",
+    "topic": "cybercrime",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_157",
+    "topic": "assisted_reproduction",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_158",
+    "topic": "digital_marriage",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_159",
+    "topic": "taxation",
+    "language_style": "formal_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  },
+  {
+    "qid": "q_160",
+    "topic": "genetic_testing",
+    "language_style": "egyptian_ar",
+    "difficulty": "refusal",
+    "reasoning_type": "scope_check",
+    "sources": []
+  }
+]
