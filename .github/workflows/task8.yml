@@ -1,0 +1,23 @@
+name: Task 8 benchmark
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r demo/benchmark/requirements.txt
+      - run: python data/check_test_set.py --todo
+      - run: git diff --exit-code --ignore-cr-at-eol -- demo/data/coverage_todo.csv
+      - run: python -m unittest discover -s demo/benchmark -v
+      - run: python demo/benchmark/benchmark.py --output "$GITHUB_STEP_SUMMARY"
